@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUMB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/sryle.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container navbar">
+        <a href="./index.html" class="brand" aria-label="CRUMB home">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span
+            ><strong>CRUMB</strong><small>ARTISAN BAKERY & COFFEE</small></span
+          >
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a class="active" href="#home">HOME</a>
+          <a href="#shop">SHOP</a>
+          <a href="#about">ABOUT</a>
+          <a href="#contact">CONTACT</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="icon-button" id="search-toggle" aria-label="Search">
+            ⌕
+          </button>
+          <button
+            class="icon-button"
+            id="wishlist-button"
+            aria-label="Favorites"
+          >
+            ♡<span class="counter" id="wishlist-count">0</span>
+          </button>
+          <button
+            class="icon-button"
+            id="cart-button"
+            aria-label="Shopping basket"
+          >
+            ♧<span class="counter" id="cart-count">0</span>
+          </button>
+          <div class="auth-area" id="auth-area">
+            <a class="login-link" id="auth-link" href="./login.html">LOGIN</a>
+            <a class="register-link" id="register-link" href="./register.html"
+              >REGISTER</a
+            >
+          </div>
+          <button class="menu-button" id="menu-button" aria-label="Open menu">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <button class="close-menu" id="close-menu">×</button>
+      <a href="#home">HOME</a><a href="#shop">SHOP</a><a href="#about">ABOUT</a
+      ><a href="#contact">CONTACT</a>
+      <a href="./login.html" id="mobile-auth-link">LOGIN</a>
+      <a href="./register.html" id="mobile-register-link">REGISTER</a>
+    </div>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">ARTISAN BAKERY & COFFEE</p>
+            <h1>Good mornings<br />start here.</h1>
+            <p class="hero-description">
+              Artisan bakes, rich flavors, made for your everyday moments.
+            </p>
+            <div class="hero-actions">
+              <a href="#shop" class="primary-button">SHOP NOW <span>→</span></a>
+              <a href="#about" class="story-button"><span>▶</span> OUR STORY</a>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <span>Best seller</span>
+            <h2>Chocolate<br />Croissant</h2>
+            <div>
+              <strong>$5.50</strong
+              ><button class="round-add" data-quick-add="1">+</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="container">
+          <div class="shop-toolbar">
+            <div>
+              <p class="eyebrow">FRESH FROM THE OVEN</p>
+              <h2>Choose your treat.</h2>
+            </div>
+            <div class="search-box">
+              <span>⌕</span
+              ><input
+                id="search-input"
+                type="search"
+                placeholder="Search your favorite..."
+                autocomplete="off"
+              />
+              <button id="search-button">Search</button>
+            </div>
+          </div>
+
+          <div class="filters" id="filters">
+            <button class="filter active" data-category="all">All</button>
+            <button class="filter" data-category="pastries">Pastries</button>
+            <button class="filter" data-category="cookies">Cookies</button>
+            <button class="filter" data-category="cakes">Cakes</button>
+            <button class="filter" data-category="bread">Bread</button>
+            <button class="filter" data-category="drinks">Drinks</button>
+            <button class="filter" data-category="gift boxes">
+              Gift Boxes
+            </button>
+          </div>
+
+          <div class="products-grid" id="products-container"></div>
+          <div class="empty-products" id="empty-products" hidden>
+            <h3>Nothing fresh found.</h3>
+            <p>Try another search or category.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="container about-card">
+          <div class="about-copy">
+            <p class="eyebrow">OUR STORY</p>
+            <h2>Made slowly.<br /><em>Loved deeply.</em></h2>
+            <p>
+              CRUMB is a neighborhood bakery built around one simple idea: make
+              everyday mornings feel a little more special. We laminate our
+              pastries by hand, bake our bread in small batches, and serve
+              coffee that pairs naturally with both.
+            </p>
+            <div class="about-details">
+              <div>
+                <strong>06:30</strong><span>Fresh bakes<br />start daily</span>
+              </div>
+              <div>
+                <strong>SMALL</strong><span>Batch baking<br />all day</span>
+              </div>
+              <div>
+                <strong>LOCAL</strong
+                ><span>Ingredients<br />whenever possible</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-stamp">
+            <span>CRUMB</span><small>BAKED<br />WITH<br />LOVE</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="wishlist-section" id="wishlist-page">
+        <div class="container">
+          <div class="wishlist-heading">
+            <div>
+              <p class="eyebrow">YOUR SWEET LIST</p>
+              <h2>Saved for later.</h2>
+            </div>
+            <p>Keep the treats you love in one place.</p>
+          </div>
+          <div class="wishlist-grid" id="wishlist-container"></div>
+          <div class="empty-wishlist" id="empty-wishlist" hidden>
+            <span>♡</span>
+            <h3>Your sweet list is empty.</h3>
+            <p>Tap the heart on any treat to save it here.</p>
+            <a href="#shop" class="primary-button">EXPLORE THE SHOP →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="container contact-card">
+          <div>
+            <p class="eyebrow">COME SAY HELLO</p>
+            <h2>Your next good morning<br />is waiting.</h2>
+          </div>
+          <div class="contact-details">
+            <p>
+              Fresh pastries, warm bread and good coffee, prepared throughout
+              the day.
+            </p>
+            <div>
+              <strong>Mon — Sun</strong><span>06:30 AM — 10:00 PM</span>
+            </div>
+            <div>
+              <strong>Visit CRUMB</strong
+              ><span>14 Baker Street · Downtown</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="brand footer-brand">
+          <span class="brand-mark">✦</span
+          ><span
+            ><strong>CRUMB</strong><small>ARTISAN BAKERY & COFFEE</small></span
+          >
+        </div>
+        <p>& Developed by Doaa Hussein © 2026 .</p>
+      </div>
+    </footer>
+
+    <aside class="cart-sidebar" id="cart-sidebar" aria-label="Shopping basket">
+      <div class="cart-head">
+        <div>
+          <span class="eyebrow">YOUR</span>
+          <h2>Basket</h2>
+        </div>
+        <button id="close-cart">×</button>
+      </div>
+      <div id="mini-cart-items"></div>
+      <div class="mini-cart-footer">
+        <div><span>Total</span><strong id="mini-cart-total">$0.00</strong></div>
+        <a href="./cart.html" class="primary-button">VIEW BASKET →</a>
+      </div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
